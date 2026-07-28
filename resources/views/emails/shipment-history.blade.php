@@ -255,7 +255,7 @@
         @endif
 
         <div style="text-align: center;">
-            <a href="{{ url('/admin/shipments/' . $shipment->id) }}" class="cta-button">
+            <a href="{{ route('track', ['tracking_number' => $shipment->tracking_number]) }}" class="cta-button">
                 View Full Shipment Details
             </a>
         </div>
